@@ -1,4 +1,4 @@
 # research-methods-prajapati
 Research Methods
 
-As a optional add on
+As an optional add on
