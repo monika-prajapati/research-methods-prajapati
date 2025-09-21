@@ -1,2 +1,4 @@
-# esearch-methods-prajapati
+# research-methods-prajapati
 Research Methods
+
+As a optional add on
